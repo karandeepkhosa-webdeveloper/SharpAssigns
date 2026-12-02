@@ -15,3 +15,7 @@ let div2 = document.querySelectorAll('div')[1];
 let ulist = document.querySelector('ul');
 div2.insertBefore(p, ulist);
 p.setAttribute('id',"fruits-total");
+
+let newElement = document.createElement('li');
+newElement.innerHTML = "fruit <button>clickme</button> <button>clickme2</button>";
+console.log(newElement.firstChild.textContent);
