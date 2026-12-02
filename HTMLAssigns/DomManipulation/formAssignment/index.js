@@ -7,7 +7,7 @@ function handleFormSubmit(event) {
     let email = event.target.email.value;
     let phone = event.target.phone.value;
 
-    localStorage.setItem('username', JSON.stringify(username));
-    localStorage.setItem('email', JSON.stringify(email));
-    localStorage.setItem('phone', JSON.stringify(phone));
+    localStorage.setItem('username', (username));
+    localStorage.setItem('email', (email));
+    localStorage.setItem('phone', (phone));
 }
